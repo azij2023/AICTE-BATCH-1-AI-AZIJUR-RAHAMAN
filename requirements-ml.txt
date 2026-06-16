@@ -1,0 +1,15 @@
+# Heavy ML dependencies for REAL generation + CLIP recommendations.
+# Install on a machine with a GPU and internet access to Hugging Face:
+#   pip install -r requirements.txt -r requirements-ml.txt
+#
+# On first run, model weights (~4-5 GB for SD 1.5, ~600 MB for CLIP) download
+# automatically from Hugging Face. Once installed, the app auto-detects the GPU
+# and switches from demo mode to real generation.
+
+torch>=2.1
+diffusers>=0.27
+transformers>=4.38
+accelerate>=0.27
+safetensors>=0.4
+peft>=0.10
+torchvision>=0.16
